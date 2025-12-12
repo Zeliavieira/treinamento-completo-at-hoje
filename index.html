@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passo a Passo - NEXT & SALES</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #3b3b98;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    section {
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #3b3b98;
+      margin-bottom: 10px;
+    }
+    .step {
+      margin-bottom: 15px;
+      padding-left: 10px;
+      border-left: 4px solid #3b3b98;
+    }
+
+    /* Estilo das imagens inseridas */
+    .step-img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin: 10px 0;
+      border: 2px solid #ccc;
+    }
+
+    .footer {
+      background: #0B1220;
+      color: #E7EEF8;
+      padding: 25px 15px;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+    .footer-content {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .footer h3 {
+      margin-bottom: 5px;
+      font-size: 1.2rem;
+    }
+    .footer p {
+      margin: 5px 0;
+      font-size: 0.95rem;
+    }
+    .footer a {
+      color: #8FB2FF;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer small {
+      display: block;
+      margin-top: 12px;
+      font-size: 0.8rem;
+      color: #A1AEC6;
+    }
+
+
+    .passo-a-passo-salesforce {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.passo-a-passo-salesforce h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.passo {
+    margin-bottom: 40px;
+    border-left: 4px solid #007bff;
+    padding-left: 15px;
+}
+
+.passo h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.passo img {
+    width: 100%;
+    max-width: 650px;
+    display: block;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+.fluxos-reparo {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.fluxos-reparo h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.fluxo {
+    margin-bottom: 50px;
+    padding: 20px;
+    border-left: 4px solid #0057d9;
+    background: #f8f9fc;
+    border-radius: 8px;
+}
+
+.fluxo h3 {
+    margin-bottom: 10px;
+}
+
+.imagens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.imagens img {
+    width: 100%;
+    max-width: 290px;
+    border-radius: 8px;
+    display: block;
+}
+
+.sdu-tutorial {
+    width: 100%;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.sdu-tutorial h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.bloco {
+    background: #f5f5f5;
+    padding: 20px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    border-left: 5px solid #005baa;
+}
+
+.bloco h2 {
+    margin-bottom: 10px;
+}
+
+.imgs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.imgs img {
+    width: 300px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.visita-wfm {
+    padding: 20px;
+    background: #f3f3f3;
+    border-radius: 12px;
+    font-family: Arial, sans-serif;
+}
+
+.visita-wfm h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.galeria-wfm {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.galeria-wfm .item {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.galeria-wfm img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.galeria-wfm p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+  </style>
+</head>
+
+<body>
+
+<header>Passo a Passo - NEXT & SALES</header>
+
+<section>
+  <h2>ENCONTRAR CADASTRO NO SALES</h2>
+
+  <div class="step">Abre o Sales ➡️ clica em Pesquisa de cliente</div>
+  <img src="imagens/1.jpeg" alt="Tela Pesquisa de Cliente" class="step-img">
+  <img src="imagens/2.jpeg" alt="Tela Pesquisa de Cliente 2" class="step-img">
+
+  <div class="step">Tipos de documento → selecionar CPF</div>
+  <img src="imagens/3.jpeg" alt="Selecionar CPF" class="step-img">
+
+  <div class="step">Digitar o CPF do cliente</div>
+  <img src="imagens/4.jpeg" alt="Digitar CPF" class="step-img">
+
+  <div class="step">Clicar em buscar</div>
+  <img src="imagens/5.jpeg" alt="Botão Buscar" class="step-img">
+
+  <div class="step">No resultado da busca, clicar em Abrir</div>
+  <img src="imagens/6.jpeg" alt="Abrir Cliente" class="step-img">
+</section>
+
+<section>
+  <h2>NEXT – Informações do Atendimento</h2>
+  <p>Utilizado para migrações, consulta de endereço, 2ª via, verificações, débito automático, histórico e mais.</p>
+
+  <h3>Informe de Pagamento</h3>
+
+  <div class="step">Acessar módulo NEXT → Buscar por CPF</div>
+  <img src="imagens/7.jpeg" alt="NEXT Buscar CPF" class="step-img">
+
+  <div class="step">Itens de Fatura</div>
+  <img src="imagens/14.jpeg"Itens de Fatura" class="step-img">
+
+  <div class="step">Buscar Agora</div>
+  <img src="imagens/13.jpeg" alt="Buscar Agora" class="step-img">
+
+  <div class="step">Duplo clique em Conta Financeira</div>
+  <img src="imagens/12.jpeg" alt="Conta Financeira" class="step-img">
+
+  <div class="step">Lista de Faturas → Buscar Agora</div>
+  <img src="imagens/11.jpeg" alt="Lista de Faturas" class="step-img">
+
+   <div class="step">Lista de Faturas → Buscar Agora</div>
+  <img src="imagens/10.jpeg" alt="Buscar Agora" class="step-img">
+
+  <div class="step">SELECIONA A CONTA DESEJADA e No finl da página  INFORME DE PAGAMENTO</div>
+  <img src="imagens/9.jpeg" alt="Informe de Pagamento" class="step-img">
+
+  
+</section>
+
+<section>
+  <h2>2ª Via / Reenvio de Fatura</h2>
+
+  <div class="step">Buscar CPF no NEXT</div>
+  <img src="imagens/7.jpeg" alt="Buscar CPF" class="step-img">
+
+  <div class="step">Itens de Fatura</div>
+<img src="imagens/14.jpeg"Itens de Fatura" class="step-img">
+
+  <div class="step">Buscar Agora</div>
+  <img src="imagens/13.jpeg" alt="Buscar Agora" class="step-img">
+
+  <div class="step">Conta Financeira → Lista de Faturas</div>
+  <img src="imagens/12.jpeg" alt="Lista de Faturas" class="step-img">
+
+  <div class="step">Reenviar Fatura → escolher email/SMS</div>
+  <img src="imagens/11.jpeg" alt="Reenviar Fatura" class="step-img">
+
+   <div class="step">Lista de Faturas → Buscar Agora</div>
+  <img src="imagens/10.jpeg" alt="Buscar Agora" class="step-img">
+
+     <div class="step">SELECIONA A CONTA DESEJADA  e No finl da página  REENVIAR FATURA </div>
+  <img src="imagens/32.png" alt="Buscar Agora" class="step-img">
+
+     <div class="step">SELECIONA A FORMA DE ENVIO (CONFIRMA O EMAIL OU CONTATO PARA SMS COM O CLIENTE) > REENVIAR imagem  </div>
+  <img src="imagens/33.png" alt="Buscar Agora" class="step-img">
+
+</section>
+
+<section>
+  <h2>Alterar Forma de Pagamento – Débito Automático</h2>
+
+  <div class="step">Buscar CPF no NEXT clica em  buscar agora</div>
+  <img src="imagens/7.jpeg" alt="Buscar CPF" class="step-img">
+
+    <div class="step">Itens de Fatura</div>
+<img src="imagens/14.jpeg"Itens de Fatura" class="step-img">
+
+  <div class="step">Conta Pós-Paga → Consultar Faturas</div>
+  <img src="imagens/21.jpeg" alt="Consultar Faturas" class="step-img">
+
+  <div class="step"> NO CANTO SUPERIOR DIREITO, EM MEIOS DE PAGAMENTO SELECIONE A CAIXINHA COM ÍCONE VERDE</div>
+  <img src="imagens/22.jpeg" alt="Meios de Pagamento" class="step-img">
+
+  <div class="step"> criar</div>
+  <img src="imagens/51.png" alt="Selecionar Banco" class="step-img">
+
+
+  <div class="step">SELECIONE O BANCO NA CAIXINHA VERDE  </div>
+  <img src="imagens/34.png" alt="Salvar Dados" class="step-img">
+
+  <div class="step">Buscar Agora canto superior esquerdo </div>
+  <img src="imagens/buscar agora.png" alt="Salvar Dados" class="step-img">
+
+   <div class="step">PREENCHA OS DADOS DO BANCO  e no final da pagina clica em  Selecionar </div>
+  <img src="imagens/35.png" alt="Salvar Dados" class="step-img">
+
+</section>
+
+</section>
+
+<section>
+  <h2>Alterar Data de Vencimento</h2>
+
+  <div class="step">Buscar CPF no NEXT</div>
+  <img src="imagens/7.jpeg" alt="Buscar CPF" class="step-img">
+
+  <div class="step">Clicar no nome do cliente</div>
+  <img src="imagens/26.jpeg" alt="Nome do Cliente" class="step-img">
+
+  <div class="step">seleciona o ciclo / Selecionar ciclo atual</div>
+  <img src="imagens/25.jpeg" alt="Ciclo Atual" class="step-img">
+
+  <div class="step">CLICA NA CAIXINHA COM UMA INTERROGAÇÃO  </div>
+  <img src="imagens/37.png" alt="Nova Data" class="step-img">
+
+  <div class="step">SELECIONA O VENCIMENTO DESEJADO  no final da pagina clica em  SELECIONAR  </div>
+  <img src="imagens/38.png" alt="Nova Data" class="step-img">
+
+  <div class="step">Salvar  no final da pagina clica em  SELECIONAR  </div>
+  <img src="imagens/39.png" alt="Nova Data" class="step-img">
+  
+</section>
+
+
+
+
+<section class="passo-a-passo-salesforce">
+    <h2>Passo a Passo - Fluxo no Salesforce</h2>
+
+    <div class="passo">
+        <h3>1. Selecionar a opção "Relacionamentos" no Salesforce</h3>
+        <p>Clique na aba de Relacionamentos para iniciar o fluxo.</p>
+        <img src="imagens/52.jpg" alt="Relacionamentos no Salesforce">
+    </div>
+
+    <div class="passo">
+        <h3>2. Selecionar a instância ou linha com problema</h3>
+        <p>Escolha a instância correspondente ao atendimento.</p>
+        <img src="imagens/53.jpg" alt="Selecionar instância">
+    </div>
+
+    <div class="passo">
+        <h3>3. Selecionar SOLICITAÇÃO > SUPORTE TÉCNICO</h3>
+        <p>Acesse o menu de Solicitação e selecione a opção de Suporte Técnico.</p>
+        <img src="imagens/54.jpg" alt="Solicitação Suporte Técnico">
+    </div>
+
+    <div class="passo">
+        <h3>4. Inserir a senha redecorp e o número 80</h3>
+        <p>Preencha conforme solicitado no Salesforce para avançar.</p>
+        <img src="imagens/55.jpg" alt="Senha redecorp e 80">
+    </div>
+
+    <div class="passo">
+        <h3>5. A primeira pergunta não carrega no início</h3>
+        <p>Conforme indicado em azul, é necessário enviar a resposta para liberar o restante.</p>
+        <img src="imagens/56.jpg" alt="Pergunta não carregada">
+    </div>
+
+    <div class="passo">
+        <h3>6. Clicar no círculo azul para retornar à pergunta</h3>
+        <p>Utilize o botão indicado para voltar e revisar a pergunta inicial.</p>
+        <img src="imagens/57.jpg" alt="Botão azul para voltar">
+    </div>
+
+    <div class="passo">
+        <h3>7. Seguir com o fluxo normal</h3>
+        <p>Continue com o atendimento normalmente e registre a resolutividade.</p>
+        <img src="imagens/58.jpg" alt="Fluxo normal e resolutividade">
+    </div>
+</section>
+
+
+<section class="fluxos-reparo">
+
+    <h2>Reparo de Banda Larga — Fluxos de Atendimento</h2>
+
+    <!-- REPARO BANDA LARGA -->
+    <div class="fluxo">
+        <h3>SOLICITAÇÃO > SUPORTE TÉCNICO > REPARO BANDA LARGA</h3>
+         <div class="imagens">
+            <img src="imagens/59.jpg" alt="Reparo banda larga - imagem 1">
+            <img src="imagens/60.jpg" alt="Reparo banda larga - imagem 2">
+            <img src="imagens/61.jpg" alt="Reparo banda larga - imagem 3">
+        </div>
+    </div>
+        <p><strong>Fluxo utilizado quando o cliente está sem navegação, apresentando sintomas como:</strong></p>
+        <ul>
+            <li>Todos os LEDs piscando</li>
+            <li>LED vermelho parado — sem sincronismo</li>
+            <li>LED vermelho piscando</li>
+            <li>LED piscando em azul</li>
+        </ul>
+
+       
+
+
+    <!-- REPARO LINHA TELEFÔNICA -->
+    <div class="fluxo">
+        <h3>SOLICITAÇÃO > SUPORTE TÉCNICO > REPAROS LINHA</h3>
+        <p><strong>Fluxo utilizado quando o cliente informa problemas na linha telefônica.</strong></p>
+
+        <div class="imagens">
+            <img src="imagens/62.jpg" alt="Reparo linha - imagem 1">
+            <img src="imagens/63.jpg" alt="Reparo linha - imagem 2">
+            <img src="imagens/64.jpg" alt="Reparo linha - imagem 3">
+        </div>
+    </div>
+
+
+    <!-- REPARO TV -->
+    <div class="fluxo">
+        <h3>SOLICITAÇÃO > SUPORTE TÉCNICO > REPARO TV</h3>
+        <p><strong>
+            Fluxo utilizado quando o cliente informa problemas com falha de transmissão.<br>
+            (Lembre-se: Verifique primeiro a banda larga!)
+        </strong></p>
+
+        <div class="imagens">
+            <img src="imagens/64.jpg" alt="Reparo TV - imagem 1">
+            <img src="imagens/65.jpg" alt="Reparo TV - imagem 2">
+            <img src="imagens/66.jpg" alt="Reparo TV - imagem 3">
+        </div>
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<section>
+  <h2>PALITAGEM NOVO CLIENTE</h2>
+
+  <div class="step">Buscar CPF</div>
+  <img src="imagens/7.jpeg" alt="Buscar CPF" class="step-img">
+
+  <div class="step">Ir para Palitagem → </div>
+  <img src="imagens/28.jpeg" alt="Palitagem" class="step-img">
+
+   <div class="step"> FAVOR ESPECIFICAR </div>
+  <img src="imagens/31.jpeg" alt="Palitagem" class="step-img">
+
+  <div class="step">SUPORTE TÉCNICO → </div>
+  <img src="imagens/29.jpeg" alt="Suporte Técnico" class="step-img">
+
+   <div class="step">clica em FIM  CANTO SUPERIOR DIREITO</div>
+  <img src="imagens/40.png" alt="Suporte Técnico" class="step-img">
+
+</section>
+
+<section>
+  <h2>GPS NEXT (Roxo)</h2>
+  <p>Agendamentos técnicos e fluxos gerais.
+    GPS NEXT (ROXO): Seguimos o fluxo técnico e fazemos agendamento técnico de todos os clientes que tem serviço ativo no VIVO NEXT.  
+  </p>
+
+  <h3>SOLICITACAO > SOLICITACOES SERVICOS > REINSTALAR PRODUTO / EQUIPAMENTO: 
+Fluxo utilizado para mudar local do ponto e reinstalação. banda larga, telefone fixo ou televisão   Ex.: o modem do cliente está na sala e ele quer mudar para o quarto 
+solicitar modem wifi 6  reinstalação</h3>
+ 
+  <img src="imagens/41.png" alt="Reinstalar Produto" class="step-img">
+  <img src="imagens/42.png" alt="Reinstalar Produto 2" class="step-img">
+  <img src="imagens/43.png" alt="Reinstalar Produto 3" class="step-img">
+
+  <h3>SOLICITACAO > REPAROS BANDA LARGA > SUPORTE MODEM/REPETIDOR: 
+Fluxo utilizado quando o cliente informa que está com problemas no modem ou repetidor wifi, que o modem não liga, que queimou, etc.</h3>
+  <img src="imagens/44.png" alt="Modem" class="step-img">
+  <img src="imagens/45.png" alt="Modem" class="step-img">
+  <img src="imagens/46.png" alt="Modem" class="step-img">
+  <P>SOLICITACAO > REPAROS BANDA LARGA > CABO ARREBENTADO Fluxo utilizado quando o cliente informa que tem algum cabo arrebentado na rua, ou que o caminhão arrebentou, etc. </P>
+</section>
+
+<section>
+  <h2>Palitagem no Salesforce</h2>
+
+  <div class="step">Aba de Relacionamentos</div>
+  <div class="step">Tipo: FIXA</div>
+  <div class="step">Selecionar Instância</div>
+  <div class="step">Seguir Árvore → Encaminhamento Técnico</div>
+
+  <img src="imagens/50.jpg" alt="Salesforce Palitagem" class="step-img">
+</section>
+
+<section class="reset-banda">
+    <h2>SDU – Resetar Banda Larga</h2>
+
+    <div class="passo">
+        <h3>1. Abrir o SDU</h3>
+        <p>Abra o sistema SDU no computador.</p>
+        <img src="imagens/80.png" alt="Abrir SDU">
+    </div>
+
+    <div class="passo">
+        <h3>2. CPF → Buscar</h3>
+        <p>Digite o CPF do cliente e clique em <strong>Buscar</strong>.</p>
+        <img src="imagens/81.png" alt="Tela de CPF e botão Buscar">
+    </div>
+
+    <div class="passo">
+        <h3>3. Acessar o SDU do cliente</h3>
+        <p>Após buscar, o SDU do cliente irá abrir automaticamente.</p>
+        <img src="imagens/82.png" alt="SDU do cliente aberto">
+    </div>
+
+    <div class="passo">
+        <h3>4. Acesso → Informações OLT</h3>
+        <p>Clique no menu <strong>Acesso</strong> e depois em <strong>Informação OLT</strong>.</p>
+        <img src="imagens/83.png" alt="Menu Acesso">
+        
+    </div>
+
+    <div class="passo">
+        <h3>5. Reset UOT e Corrigir Profile</h3>
+        <p>Desça a barra de rolagem e clique em <strong>Reset UOT</strong> e depois em <strong>Corrigir Profile</strong>.</p>
+        <img src="imagens/84.png" alt="Reset UOT e Corrigir Profile">
+    </div>
+
+    <div class="passo">
+        <h3>6. Orientação ao Cliente</h3>
+        <p>Peça ao cliente para desligar o modem da tomada, aguardar 10 segundos e ligar novamente.</p>
+        <p>✔ Se resolver: seguir o fluxo normal de atendimento.<br>
+           ❌ Se não resolver: realizar <strong>agendamento técnico</strong>.</p>
+    </div>
+</section>
+
+<section class="sdu-tutorial">
+
+    <h1>Guia de Procedimentos no SDU</h1>
+
+    <!-- ============================= -->
+    <!-- 1. MASSIVA ATIVA NO SDU -->
+    <!-- ============================= -->
+    <div class="bloco">
+        <h2>1️⃣ Como identificar massiva ativa no SDU</h2>
+        <p>Siga as imagens abaixo para identificar se existe uma massiva associada ao cliente.</p>
+
+        <div class="imgs">
+            <img src="imagens/90.png" alt="Imagem 1 - Massiva SDU">
+            <img src="imagens/91.png" alt="Imagem 2 - Massiva SDU">
+            <img src="imagens/92.png" alt="Imagem 3 - Massiva SDU">
+            <img src="imagens/93.png" alt="Imagem 4 - Massiva SDU">
+        </div>
+
+        <ol>
+            <li>Acesse o SDU e entre com os dados do cliente.</li>
+            <li>Vá até a aba <strong>Banda Larga</strong>.</li>
+            <li>Localize a informação de <strong>massiva ativa</strong> no topo do painel.</li>
+            <li>Caso a massiva esteja ativa, seguir procedimento padrão de massiva.</li>
+        </ol>
+    </div>
+
+    <!-- ============================= -->
+    <!-- 2. BLOQUEIO POR FATURA -->
+    <!-- ============================= -->
+    <div class="bloco">
+        <h2>2️⃣ Como verificar no SDU se o cliente está com bloqueio por fatura</h2>
+        <p>Utilize as imagens abaixo como referência para identificar se existe bloqueio financeiro.</p>
+
+        <div class="imgs">
+            <img src="imagens/94.png" alt="Imagem 1 - Bloqueio por fatura">
+            <img src="imagens/95.png" alt="Imagem 2 - Bloqueio por fatura">
+            <img src="imagens/96.png" alt="Imagem 3 - Bloqueio por fatura">
+        </div>
+
+        <ol>
+            <li>Acesse o SDU e entre na área <strong>Assinante</strong>.</li>
+            <li>Procure por alertas como: <em>"Serviço suspenso por pendência financeira"</em>.</li>
+            <li>Caso apareça bloqueio, orientar o cliente sobre regularização da fatura.</li>
+        </ol>
+    </div>
+
+    <!-- ============================= -->
+    <!-- 3. ATUALIZAÇÃO TELEFONE FIXO -->
+    <!-- ============================= -->
+    <div class="bloco">
+        <h2>3️⃣ Como fazer atualização do telefone fixo no SDU</h2>
+        <p>Siga os passos ilustrados nas imagens abaixo para resolver problemas com linha fixa.</p>
+
+        <div class="imgs">
+            <img src="imagens/97.png" alt="Imagem 1 - Telefone Fixo SDU">
+            <img src="imagens/98.png" alt="Imagem 2 - Telefone Fixo SDU">
+            <img src="imagens/99.png" alt="Imagem 3 - Telefone Fixo SDU">
+            <img src="imagens/100.png" alt="Imagem 4 - Telefone Fixo SDU">
+        </div>
+
+        <ol>
+            <li>Entre na aba <strong>Banda Larga</strong> ou <strong>Telefone</strong> no SDU.</li>
+            <li>Acesse o menu de <strong>Diagnóstico Porta FXS</strong>.</li>
+            <li>Verifique o status SIP do cliente.</li>
+            <li>Clique em <strong>Reset SIP</strong> para atualização da linha.</li>
+        </ol>
+    </div>
+
+    <!-- ============================= -->
+    <!-- 4. ATUALIZAÇÃO TV SDU -->
+    <!-- ============================= -->
+    <div class="bloco">
+        <h2>4️⃣ Como fazer atualização de TV no SDU</h2>
+        <p>Acompanhe o passo a passo demonstrado para reprovisionar ou validar serviços de TV.</p>
+
+        <div class="imgs">
+            <img src="imagens/101.png" alt="Imagem 1 - TV SDU">
+            <img src="imagens/102.png"Imagem 2 - TV SDU">
+            <img src="imagens/103.png" alt="Imagem 3 - TV SDU">
+            <img src="imagens/104.png" alt="Imagem 4 - TV SDU">
+            <img src="imagens/105.png" alt="Imagem 5 - TV SDU">
+        </div>
+
+        <ol>
+            <li>Acesse a aba <strong>TV</strong> no SDU.</li>
+            <li>Verifique pacotes e status da plataforma.</li>
+            <li>Localize o botão <strong>Validar e Aprovisionar Serviços</strong>.</li>
+            <li>Clique para atualizar a TV e aguarde a sincronização.</li>
+            <li>Se necessário, reenviar pacotes de TV.</li>
+        </ol>
+    </div>
+
+</section>
+<section class="visita-wfm">
+    <h2>Consultar Visita Técnica no WFM</h2>
+
+    <div class="galeria-wfm">
+        <div class="item">
+            <img src="imagens/106.png"Tela 1 - WFM">
+            <p>consulta de ordens tts</p>
+        </div>
+
+        <div class="item">
+            <img src="imagens/107.png" alt="Tela 2 - WFM">
+            <p>documento digita cpf</p>
+        </div>
+
+        <div class="item">
+            <img src="imagens/108.png" alt="Tela 3 - WFM">
+            <p>Consultar</p>
+        </div>
+
+        <div class="item">
+            <img src="imagens/109.png" alt="Tela 4 - WFM">
+            <p>Detalhar</p>
+        </div>
+
+        <div class="item">
+            <img src="imagens/110.png" alt="Tela 5 - WFM">
+            <p>numero em Atividade de campo no canto superior esquerdo da tela</p>
+        </div>
+    </div>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-content">
+    <h3>Criado por Maria Zélia Vieira</h3>
+    <p>Desenvolvedora Front-End | HTML5 • CSS3 • JavaScript • Bootstrap • Python</p>
+
+    <div class="footer-links">
+      <p><strong>Telefone:</strong> (71) 99297-6472</p>
+      <p><strong>E-mail:</strong> zeliavieira32@hotmail.com</p>
+            <p>
+  <strong>Instagram:</strong> 
+  <a href="https://www.instagram.com/zeliavieiracriacoes" target="_blank" rel="noopener noreferrer">
+    @zeliavieiracriacoes
+  </a>
+</p>
+    </div>
+
+    <small>Certificada pelo Programa Elas Na Tech — Salvador/BA — 2023</small>
+  </div>
+</footer>
+
+</body>
+</html>mg/salesforce1.png
